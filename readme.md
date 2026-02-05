@@ -18,5 +18,4 @@ Aplicaci√≥n de escritorio que consume una API REST desarrollada en Django (patr√
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/usuario/nombre-repo.git
-cd nombre-repo
+git clone https://github.com/TU

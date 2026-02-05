@@ -1,19 +1,10 @@
-# Ignorar entorno virtual
 venv/
-source/
-.env
-
-# Ignorar cachés de Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-
-# Ignorar base de datos local
 *.sqlite3
 db.sqlite3
-
-# Ignorar compilaciones de PyInstaller
 build/
 dist/
 *.spec

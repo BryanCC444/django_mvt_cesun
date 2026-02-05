@@ -1,11 +1,12 @@
-from django.http import JsonResponse, HttpResponse
+from rest_framework.response import Response
+from rest_framework.decorators import api_view
 from .models import Producto
 
-# Vista para la raíz
-def home(request):
-    return HttpResponse("<h1>Bienvenido a mi proyecto Django MVT</h1>")
-
-# Vista para la API
+@api_view(['GET'])
 def productos_api(request):
-    productos = list(Producto.objects.values())
-    return JsonResponse(productos, safe=False)
+    productos = Producto.objects.all().values('id', 'nombre', 'precio')
+    return Response(list(productos))
+from django.http import HttpResponse
+
+def home(request):
+    return HttpResponse("Bienvenido a la API de productos")
